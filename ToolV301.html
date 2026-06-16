@@ -76,10 +76,26 @@ th {
 
 /* ── Sticky columns ── */
 .sticky1 { position: sticky; left: 0;    background: white; z-index: 5; }
-.sticky2 { position: sticky; left: 160px; background: white; z-index: 5; }
+/*.sticky2 { position: sticky; left: 160px; background: white; z-index: 5; }
 
-th.sticky1, th.sticky2 { background: #d9edf7; }
+th.sticky1, th.sticky2 { background: #d9edf7; }*/
+    
+.sticky1{
+    left:0;
+    background:white;
+}
 
+td.sticky1{
+    position:sticky;
+    z-index:5;
+}
+
+th.sticky1{
+    position:sticky;
+    top:0;
+    z-index:30;
+    background:#d9edf7;
+}    
 .modified      { background: #fff3cd !important; }
 .duplicate-cell { background: #ffcccc !important; }
 .highlight-cell { background: yellow !important; }
